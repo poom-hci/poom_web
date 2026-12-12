@@ -6,6 +6,7 @@
 
 ### 펫로스 증후군을 위한 음성 감정 인식 기반 햅틱 메모리얼 오브제
 
+![Date](https://img.shields.io/badge/기간-2026.04_~_2026.06-6B7280?style=for-the-badge)
 ![Course](https://img.shields.io/badge/HCI개론-캡스톤디자인_2026-1E3A8A?style=for-the-badge)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
